@@ -1,0 +1,9 @@
+[MASTER]
+init-hook='import sys, os; sys.path.append(os.getcwd())'
+
+[DESIGN]
+max-args=7
+max-positional-arguments=7
+
+[FORMAT]
+max-line-length=100
