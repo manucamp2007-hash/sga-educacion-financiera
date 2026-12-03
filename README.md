@@ -108,4 +108,9 @@ El sistema utiliza clases y objetos para representar las entidades del entorno a
 
 ## Organización del código fuente
 
-El proyecto distribuye sus responsabilidades en diferentes carpetas, separando los modelos, servicios, pruebas y componentes relacionados con la base de datos.
+El proyecto distribuye sus responsabilidades en diferentes carpetas, separando los modelos, servicios, pruebas y componentes relacionados con la base de datos.git add README.md
+
+
+## Validación de información
+
+El sistema debe verificar los datos ingresados por los usuarios para mantener la coherencia de los registros académicos y evitar información incorrecta.
