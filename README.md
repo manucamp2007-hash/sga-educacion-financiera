@@ -95,3 +95,7 @@ La aplicación contempla diferentes temas financieros:
 ## Gestión de matrículas
 
 El sistema permite gestionar las matrículas de los estudiantes en los diferentes cursos de educación financiera.
+
+## Gestión de calificaciones
+
+La aplicación permite gestionar las notas asociadas a los procesos académicos de los estudiantes.
