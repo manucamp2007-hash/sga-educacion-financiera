@@ -74,3 +74,6 @@ El sistema permite:
 - Gestionar cursos de educación financiera.
 - Realizar matrículas.
 - Registrar calificaciones.
+## Gestión de estudiantes
+
+El sistema permite administrar la información de los estudiantes, utilizando sus respectivos datos y registros académicos.
