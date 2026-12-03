@@ -99,3 +99,8 @@ El sistema permite gestionar las matrículas de los estudiantes en los diferente
 ## Gestión de calificaciones
 
 La aplicación permite gestionar las notas asociadas a los procesos académicos de los estudiantes.
+
+
+## Programación orientada a objetos
+
+El sistema utiliza clases y objetos para representar las entidades del entorno académico, facilitando la organización y reutilización del código.
