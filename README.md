@@ -114,3 +114,7 @@ El proyecto distribuye sus responsabilidades en diferentes carpetas, separando l
 ## Validación de información
 
 El sistema debe verificar los datos ingresados por los usuarios para mantener la coherencia de los registros académicos y evitar información incorrecta.
+
+## Manejo de errores
+
+La aplicación contempla el manejo de situaciones inesperadas durante la ejecución para facilitar la identificación y corrección de posibles fallos.
