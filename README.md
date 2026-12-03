@@ -33,3 +33,44 @@ y conexión), `pruebas/` (pytest), `diagramas/` (UML), `main.py` (menú).
 
 ## Capturas del menú
 (Agregar aquí las capturas de pantalla.)
+
+
+## Descripción del proyecto
+
+FinEdu SGA es un sistema desarrollado en Python que permite gestionar información relacionada con la educación financiera dentro de un entorno académico.
+
+## Objetivo general
+
+Desarrollar una aplicación que facilite la gestión de información académica y financiera mediante herramientas tecnológicas.
+## Tecnologías utilizadas
+
+- Python: lenguaje principal de programación.
+- MySQL: sistema de gestión de bases de datos.
+- SQL: lenguaje utilizado para las consultas y estructura de la base de datos.
+
+## Modelos del sistema
+
+El proyecto cuenta con diferentes modelos para organizar la información:
+
+- Persona
+- Estudiante
+- Docente
+- Curso
+- Calificación
+- Certificado
+- Matrícula
+- Tema financiero
+
+## Base de datos
+
+El sistema utiliza MySQL para almacenar y organizar la información.
+
+La carpeta database contiene los archivos relacionados con la conexión y la estructura de la base de datos.
+## Funcionalidades principales
+
+El sistema permite:
+- Registrar y gestionar estudiantes.
+- Administrar información de docentes.
+- Gestionar cursos de educación financiera.
+- Realizar matrículas.
+- Registrar calificaciones.
