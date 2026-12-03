@@ -74,6 +74,24 @@ El sistema permite:
 - Gestionar cursos de educación financiera.
 - Realizar matrículas.
 - Registrar calificaciones.
+
 ## Gestión de estudiantes
 
 El sistema permite administrar la información de los estudiantes, utilizando sus respectivos datos y registros académicos.
+ 
+ ## Gestión de docentes
+
+El módulo de docentes permite organizar la información de los profesores que participan en los procesos de educación financiera.
+
+## Cursos de educación financiera
+
+La aplicación contempla diferentes temas financieros:
+- Presupuesto.
+- Ahorro.
+- Crédito.
+- Inversión.
+- Seguridad financiera.
+
+## Gestión de matrículas
+
+El sistema permite gestionar las matrículas de los estudiantes en los diferentes cursos de educación financiera.
