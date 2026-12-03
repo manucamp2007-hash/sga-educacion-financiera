@@ -7,7 +7,7 @@ educación financiera (presupuesto, ahorro, crédito, inversión, seguridad) y m
 ## Integrantes
 - Manuel Campuzano 
 - Isabella Castro
-- Santiago Fajardo
+
 
 
 ## Instalación
