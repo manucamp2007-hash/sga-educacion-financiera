@@ -31,8 +31,7 @@ pylint modelos/ servicios/ database/ main.py
 `modelos/` (clases de dominio), `servicios/` (gestores y repositorios MySQL), `database/` (script SQL
 y conexión), `pruebas/` (pytest), `diagramas/` (UML), `main.py` (menú).
 
-## Capturas del menú
-(Agregar aquí las capturas de pantalla.)
+
 
 
 ## Descripción del proyecto
